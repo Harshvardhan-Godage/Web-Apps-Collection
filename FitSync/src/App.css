@@ -1,0 +1,179 @@
+* {
+  transition: all 0.2s ease-in-out;
+}
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: radial-gradient(circle at top left, #1e293b, #020617);
+  color: white;
+  overflow: hidden;
+}
+body::before {
+  content: "";
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  background: #22c55e;
+  filter: blur(150px);
+  opacity: 0.15;
+  top: -100px;
+  left: -100px;
+  z-index: -1;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  background: #3b82f6;
+  filter: blur(150px);
+  opacity: 0.1;
+  bottom: -100px;
+  right: -100px;
+  z-index: -1;
+}
+
+.app-layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: #020617;
+  border-right: 1px solid #1e293b;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  margin-bottom: 25px;
+}
+
+.sidebar button {
+  margin: 6px 0;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  background: #1e293b;
+  color: white;
+}
+
+.sidebar .active {
+  background: #22c55e;
+  color: black;
+  font-weight: bold;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+}
+
+/* CARD */
+.card {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.05);
+  padding: 20px;
+  margin: 15px 0;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #22c55e;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #1e293b;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+li button {
+  background: #ef4444;
+  color: white;
+}
+
+input, select {
+  width: 100%;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #020617;
+  color: white;
+}
+
+.form button {
+  width: 100%;
+  margin-top: 10px;
+  background: #22c55e;
+  color: black;
+}
+.stats {
+  display: flex;
+  gap: 15px;
+}
+
+.stat-box {
+  flex: 1;
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #1e293b;
+}
+.sidebar .active {
+  background: linear-gradient(45deg, #22c55e, #4ade80);
+  color: black;
+  box-shadow: 0 0 15px rgba(34,197,94,0.5);
+}
+input:focus, select:focus {
+  outline: 2px solid #22c55e;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+.card input,
+.card select {
+  margin-bottom: 10px;
+}
+
+.card button {
+  margin-top: 10px;
+}
+.card h4 {
+  margin-top: 10px;
+  color: #22c55e;
+}
